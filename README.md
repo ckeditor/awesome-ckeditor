@@ -50,6 +50,7 @@ CKEditor is a modern JavaScript rich-text editor with MVC architecture, custom d
 - [AI agent](https://github.com/dxpr/ckeditor5-ai-agent) - AI-assisted text generation using various LLM models.
 - [Line height](https://github.com/rickx81/ckeditor5-line-height) - Text line-height adjustment.
 - [Video uploader](https://github.com/alikhosravidev/ckeditor5-video-uploader) - Video uploading and embedding.
+- [AI detector](https://github.com/assetfeed/ai-detector-plugins/tree/main/packages/ckeditor5) - Flags passages that read as AI-written in a layer beside the content, without changing the editor data. Needs an AssetFeed API key.
 
 ## Developer tools
 
