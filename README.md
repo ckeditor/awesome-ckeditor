@@ -44,6 +44,7 @@ CKEditor is a modern JavaScript rich-text editor with MVC architecture, custom d
 
 ## Plugins
 
+- [AI detector](https://github.com/assetfeed/ai-detector-plugins/tree/main/packages/ckeditor5) - Flags passages that read as AI-written in a layer beside the content, without changing the editor data. Needs an AssetFeed API key.
 - [Mermaid](https://github.com/ckeditor/ckeditor5-mermaid) - Embeds and renders Mermaid diagrams.
 - [CKEditor footnotes](https://www.npmjs.com/package/ckeditor5-footnotes) - Footnote references and content in documents.
 - [Math equations](https://github.com/isaul32/ckeditor5-math) - TeX-based math equations rendered via MathJax or KaTeX.
