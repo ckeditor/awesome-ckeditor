@@ -50,6 +50,7 @@ CKEditor is a modern JavaScript rich-text editor with MVC architecture, custom d
 - [AI agent](https://github.com/dxpr/ckeditor5-ai-agent) - AI-assisted text generation using various LLM models.
 - [Line height](https://github.com/rickx81/ckeditor5-line-height) - Text line-height adjustment.
 - [Video uploader](https://github.com/alikhosravidev/ckeditor5-video-uploader) - Video uploading and embedding.
+- [ckeditor5-image-editor](https://github.com/founden-bot/snapapp-annotate/tree/main/ckeditor5) - MIT-licensed CKEditor 5 plugin adding an `editImage` balloon toolbar button for self-hosted cropping, arrows, numbered steps, and pixel-level redaction via `FileRepository` or custom upload callbacks.
 
 ## Developer tools
 
